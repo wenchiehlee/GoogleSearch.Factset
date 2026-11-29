@@ -1,7 +1,27 @@
 ================================================================================
 QUARANTINE REPORT
-Generated: 2026-11-28 03:37:43
+Generated: 2026-11-29 01:23:30
 Quality threshold: <= 7.4
 ================================================================================
 
-No old files found!
+Total old files found: 1
+
+
+Stock: 3260 (威剛)
+  Old files: 1
+
+  File: 3260_威剛_factset_4339facb.md
+    Date: 2026/01/16
+    Age: 317 days
+    Quality: 6.8
+    Reasons: low_quality
+
+
+================================================================================
+SUMMARY
+================================================================================
+Total stocks affected: 1
+Total files to quarantine: 1
+Average age: 317.0 days
+Low quality files: 1
+Oldest file: 3260_威剛_factset_4339facb.md (317 days)
