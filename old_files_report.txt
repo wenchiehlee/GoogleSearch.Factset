@@ -1,18 +1,82 @@
 ================================================================================
 QUARANTINE REPORT
-Generated: 2026-11-30 01:38:29
+Generated: 2026-12-01 09:56:24
 Quality threshold: <= 7.4
 ================================================================================
 
-Total old files found: 1
+Total old files found: 9
 
 
-Stock: 3260 (威剛)
+Stock: 2330 (台積電)
+  Old files: 2
+
+  File: 2330_台積電_factset_f496328a.md
+    Date: 2026/07/19
+    Age: 135 days
+    Quality: 7.4
+    Reasons: low_quality
+
+  File: 2330_台積電_factset_9317e36c.md
+    Date: 2026/10/15
+    Age: 47 days
+    Quality: 7.4
+    Reasons: low_quality
+
+
+Stock: 2454 (聯發科)
+  Old files: 2
+
+  File: 2454_聯發科_factset_ad8e63a6.md
+    Date: 2026/11/02
+    Age: 29 days
+    Quality: 7.2
+    Reasons: low_quality
+
+  File: 2454_聯發科_factset_46330709.md
+    Date: 2026/12/01
+    Age: 0 days
+    Quality: 7.2
+    Reasons: low_quality
+
+
+Stock: 3035 (智原)
+  Old files: 2
+
+  File: 3035_智原_factset_a9425411.md
+    Date: 2026/10/28
+    Age: 34 days
+    Quality: 6.5
+    Reasons: low_quality
+
+  File: 3035_智原_factset_d9ad70a6.md
+    Date: 2026/11/05
+    Age: 26 days
+    Quality: 6.5
+    Reasons: low_quality
+
+
+Stock: 3443 (創意)
   Old files: 1
 
-  File: 3260_威剛_factset_4339facb.md
-    Date: 2026/01/16
-    Age: 318 days
+  File: 3443_創意_factset_3f49267b.md
+    Date: 2026/10/06
+    Age: 56 days
+    Quality: 6.9
+    Reasons: low_quality
+
+
+Stock: 3661 (世芯-KY)
+  Old files: 2
+
+  File: 3661_世芯-KY_factset_db4a415f.md
+    Date: 2026/10/12
+    Age: 50 days
+    Quality: 6.8
+    Reasons: low_quality
+
+  File: 3661_世芯-KY_factset_a1a2a87c.md
+    Date: 2026/11/09
+    Age: 22 days
     Quality: 6.8
     Reasons: low_quality
 
@@ -20,8 +84,8 @@ Stock: 3260 (威剛)
 ================================================================================
 SUMMARY
 ================================================================================
-Total stocks affected: 1
-Total files to quarantine: 1
-Average age: 318.0 days
-Low quality files: 1
-Oldest file: 3260_威剛_factset_4339facb.md (318 days)
+Total stocks affected: 5
+Total files to quarantine: 9
+Average age: 44.3 days
+Low quality files: 9
+Oldest file: 2330_台積電_factset_f496328a.md (135 days)
