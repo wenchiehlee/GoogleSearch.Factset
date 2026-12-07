@@ -1,6 +1,6 @@
 ================================================================================
 QUARANTINE REPORT
-Generated: 2026-12-06 02:01:33
+Generated: 2026-12-07 01:14:59
 Quality threshold: <= 7.4
 ================================================================================
 
@@ -12,7 +12,7 @@ Stock: 2308 (台達電)
 
   File: 2308_台達電_factset_6f5c4a81.md
     Date: 2026/05/02
-    Age: 218 days
+    Age: 219 days
     Quality: 7.2
     Reasons: low_quality
 
@@ -20,15 +20,15 @@ Stock: 2308 (台達電)
 Stock: 2330 (台積電)
   Old files: 2
 
-  File: 2330_台積電_factset_6ad8fa9c.md
-    Date: 2026/01/16
-    Age: 324 days
+  File: 2330_台積電_factset_f496328a.md
+    Date: 2026/07/19
+    Age: 141 days
     Quality: 7.5
     Reasons: inflated_quality
 
   File: 2330_台積電_factset_9317e36c.md
     Date: 2026/10/15
-    Age: 52 days
+    Age: 53 days
     Quality: 7.5
     Reasons: inflated_quality
 
@@ -36,26 +36,26 @@ Stock: 2330 (台積電)
 Stock: 2454 (聯發科)
   Old files: 2
 
+  File: 2454_聯發科_factset_ab2d2f65.md
+    Date: 2026/10/20
+    Age: 48 days
+    Quality: 6.7
+    Reasons: low_quality
+
   File: 2454_聯發科_factset_ad8e63a6.md
     Date: 2026/11/02
-    Age: 34 days
-    Quality: 6.7
-    Reasons: low_quality
-
-  File: 2454_聯發科_factset_46330709.md
-    Date: 2026/12/01
-    Age: 5 days
+    Age: 35 days
     Quality: 6.7
     Reasons: low_quality
 
 
-Stock: 3443 (創意)
+Stock: 3035 (智原)
   Old files: 1
 
-  File: 3443_創意_factset_3f49267b.md
-    Date: 2026/10/06
-    Age: 61 days
-    Quality: 6.4
+  File: 3035_智原_factset_d9ad70a6.md
+    Date: 2026/11/05
+    Age: 32 days
+    Quality: 6.5
     Reasons: low_quality
 
 
@@ -64,13 +64,13 @@ Stock: 3661 (世芯-KY)
 
   File: 3661_世芯-KY_factset_a1a2a87c.md
     Date: 2026/11/09
-    Age: 27 days
+    Age: 28 days
     Quality: 6.7
     Reasons: low_quality
 
   File: 3661_世芯-KY_factset_ee8cbdd0.md
     Date: 2026/11/23
-    Age: 13 days
+    Age: 14 days
     Quality: 6.5
     Reasons: low_quality
 
@@ -80,7 +80,7 @@ SUMMARY
 ================================================================================
 Total stocks affected: 5
 Total files to quarantine: 8
-Average age: 91.8 days
+Average age: 71.2 days
 Low quality files: 6
 Inflated quality scores (high score, no data): 2
-Oldest file: 2330_台積電_factset_6ad8fa9c.md (324 days)
+Oldest file: 2308_台達電_factset_6f5c4a81.md (219 days)
