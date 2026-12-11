@@ -1,18 +1,24 @@
 ================================================================================
 QUARANTINE REPORT
-Generated: 2026-12-10 08:55:25
+Generated: 2026-12-11 10:28:29
 Quality threshold: <= 7.4
 ================================================================================
 
-Total old files found: 7
+Total old files found: 8
 
 
 Stock: 2330 (台積電)
-  Old files: 1
+  Old files: 2
+
+  File: 2330_台積電_factset_f496328a.md
+    Date: 2026/07/19
+    Age: 145 days
+    Quality: 7.5
+    Reasons: inflated_quality
 
   File: 2330_台積電_factset_9317e36c.md
     Date: 2026/10/15
-    Age: 56 days
+    Age: 57 days
     Quality: 7.5
     Reasons: inflated_quality
 
@@ -22,23 +28,23 @@ Stock: 2454 (聯發科)
 
   File: 2454_聯發科_factset_ad8e63a6.md
     Date: 2026/11/02
-    Age: 38 days
+    Age: 39 days
     Quality: 6.7
     Reasons: low_quality
 
   File: 2454_聯發科_factset_cce77009.md
     Date: 2026/12/01
-    Age: 9 days
+    Age: 10 days
     Quality: 6.7
     Reasons: low_quality
 
 
-Stock: 3035 (智原)
+Stock: 2891 (中信金)
   Old files: 1
 
-  File: 3035_智原_factset_d9ad70a6.md
-    Date: 2026/11/05
-    Age: 35 days
+  File: 2891_中信金_factset_df2b28e7.md
+    Date: 2026/12/10
+    Age: 1 days
     Quality: 6.5
     Reasons: low_quality
 
@@ -48,7 +54,7 @@ Stock: 3443 (創意)
 
   File: 3443_創意_factset_3f49267b.md
     Date: 2026/10/06
-    Age: 65 days
+    Age: 66 days
     Quality: 6.4
     Reasons: low_quality
 
@@ -58,14 +64,14 @@ Stock: 3661 (世芯-KY)
 
   File: 3661_世芯-KY_factset_db4a415f.md
     Date: 2026/10/12
-    Age: 59 days
+    Age: 60 days
     Quality: 6.7
     Reasons: low_quality
 
-  File: 3661_世芯-KY_factset_a1a2a87c.md
-    Date: 2026/11/09
-    Age: 31 days
-    Quality: 6.7
+  File: 3661_世芯-KY_factset_ee8cbdd0.md
+    Date: 2026/11/23
+    Age: 18 days
+    Quality: 6.5
     Reasons: low_quality
 
 
@@ -73,8 +79,8 @@ Stock: 3661 (世芯-KY)
 SUMMARY
 ================================================================================
 Total stocks affected: 5
-Total files to quarantine: 7
-Average age: 41.9 days
+Total files to quarantine: 8
+Average age: 49.5 days
 Low quality files: 6
-Inflated quality scores (high score, no data): 1
-Oldest file: 3443_創意_factset_3f49267b.md (65 days)
+Inflated quality scores (high score, no data): 2
+Oldest file: 2330_台積電_factset_f496328a.md (145 days)
