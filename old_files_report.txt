@@ -1,27 +1,7 @@
 ================================================================================
 QUARANTINE REPORT
-Generated: 2026-12-12 10:54:25
+Generated: 2026-12-13 08:54:29
 Quality threshold: <= 7.4
 ================================================================================
 
-Total old files found: 1
-
-
-Stock: 2454 (聯發科)
-  Old files: 1
-
-  File: 2454_聯發科_factset_cce77009.md
-    Date: 2026/12/01
-    Age: 11 days
-    Quality: 6.7
-    Reasons: low_quality
-
-
-================================================================================
-SUMMARY
-================================================================================
-Total stocks affected: 1
-Total files to quarantine: 1
-Average age: 11.0 days
-Low quality files: 1
-Oldest file: 2454_聯發科_factset_cce77009.md (11 days)
+No old files found!
