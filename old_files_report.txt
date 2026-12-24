@@ -1,10 +1,10 @@
 ================================================================================
 QUARANTINE REPORT
-Generated: 2026-12-24 00:03:07
+Generated: 2026-12-24 23:51:45
 Quality threshold: <= 7.4
 ================================================================================
 
-Total old files found: 8
+Total old files found: 7
 
 
 Stock: 2330 (台積電)
@@ -24,17 +24,11 @@ Stock: 2330 (台積電)
 
 
 Stock: 2454 (聯發科)
-  Old files: 2
+  Old files: 1
 
   File: 2454_聯發科_factset_ab2d2f65.md
     Date: 2026/10/20
     Age: 65 days
-    Quality: 6.7
-    Reasons: low_quality
-
-  File: 2454_聯發科_factset_ad8e63a6.md
-    Date: 2026/11/02
-    Age: 52 days
     Quality: 6.7
     Reasons: low_quality
 
@@ -62,10 +56,10 @@ Stock: 3443 (創意)
 Stock: 3661 (世芯-KY)
   Old files: 2
 
-  File: 3661_世芯-KY_factset_c351e480.md
-    Date: 2026/11/14
-    Age: 40 days
-    Quality: 6.9
+  File: 3661_世芯-KY_factset_d56ac677.md
+    Date: 2026/11/07
+    Age: 47 days
+    Quality: 6.7
     Reasons: low_quality
 
   File: 3661_世芯-KY_factset_ee8cbdd0.md
@@ -79,8 +73,8 @@ Stock: 3661 (世芯-KY)
 SUMMARY
 ================================================================================
 Total stocks affected: 5
-Total files to quarantine: 8
-Average age: 60.2 days
-Low quality files: 6
+Total files to quarantine: 7
+Average age: 62.4 days
+Low quality files: 5
 Inflated quality scores (high score, no data): 2
 Oldest file: 2330_台積電_factset_f496328a.md (158 days)
