@@ -1,16 +1,16 @@
 {
   "version": "3.6.1-modified",
-  "timestamp": "2026-12-27T23:28:43.148265",
+  "timestamp": "2026-12-29T03:49:56.580625",
   "results": {
     "md_scanner": {
       "status": "success",
-      "message": "\u627e\u5230 848 \u500b MD \u6a94\u6848",
-      "files_count": 848
+      "message": "\u627e\u5230 849 \u500b MD \u6a94\u6848",
+      "files_count": 849
     },
     "md_parser": {
       "status": "success",
       "message": "MD Parser v3.6.2-md-date-migrate \u904b\u884c\u6b63\u5e38",
-      "test_file": "9914_\u7f8e\u5229\u9054_factset_fd3e01de.md",
+      "test_file": "9914_\u7f8e\u5229\u9054_factset_f4d38058.md",
       "content_date_extracted": true,
       "quality_score": 8.9,
       "enhanced_scoring": false
