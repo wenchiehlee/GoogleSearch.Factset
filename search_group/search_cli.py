@@ -35,6 +35,16 @@ if sys.platform == 'win32':
     sys.stderr = codecs.getwriter('utf-8')(sys.stderr.buffer, 'strict')
 
 # Load environment variables from .env file
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.extend(str(p / "Secret-Deck" / "scripts")
+                 for p in [*_Path(__file__).resolve().parents, _Path("/app/projects")])
+try:
+    from secret_loader import load_from_secret
+except ImportError:
+    pass
+else:
+    load_from_secret()
 env_file = Path('.env')
 try:
     from dotenv import load_dotenv

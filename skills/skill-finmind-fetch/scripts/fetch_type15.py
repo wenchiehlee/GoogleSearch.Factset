@@ -14,6 +14,16 @@ from fetch_to_csv import fetch_data, process_stock_data
 from fetch_type14 import FLOW_COLUMNS, LAST_COLUMNS, numeric, parse_daily_date
 from token_env import TokenRotator
 
+import sys as _sys
+from pathlib import Path as _Path
+_sys.path.extend(str(p / "Secret-Deck" / "scripts")
+                 for p in [*_Path(__file__).resolve().parents, _Path("/app/projects")])
+try:
+    from secret_loader import load_from_secret
+except ImportError:
+    pass
+else:
+    load_from_secret()
 load_dotenv()
 
 OUTPUT_COLUMNS = [
