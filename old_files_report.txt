@@ -1,10 +1,10 @@
 ================================================================================
 QUARANTINE REPORT
-Generated: 2026-12-30 01:19:19
+Generated: 2026-12-31 01:01:17
 Quality threshold: <= 7.4
 ================================================================================
 
-Total old files found: 9
+Total old files found: 10
 
 
 Stock: 2308 (台達電)
@@ -12,19 +12,25 @@ Stock: 2308 (台達電)
 
   File: 2308_台達電_factset_6f5c4a81.md
     Date: 2026/05/02
-    Age: 242 days
+    Age: 243 days
     Quality: 7.2
     Reasons: low_quality
 
 
 Stock: 2330 (台積電)
-  Old files: 1
+  Old files: 2
+
+  File: 2330_台積電_factset_ef1363b5.md
+    Date: 2026/04/16
+    Age: 259 days
+    Quality: 7.4
+    Reasons: low_quality
 
   File: 2330_台積電_factset_9317e36c.md
     Date: 2026/10/15
-    Age: 76 days
-    Quality: 7.5
-    Reasons: inflated_quality
+    Age: 77 days
+    Quality: 7.4
+    Reasons: low_quality
 
 
 Stock: 2454 (聯發科)
@@ -32,14 +38,14 @@ Stock: 2454 (聯發科)
 
   File: 2454_聯發科_factset_ab2d2f65.md
     Date: 2026/10/20
-    Age: 71 days
-    Quality: 6.7
+    Age: 72 days
+    Quality: 7.1
     Reasons: low_quality
 
   File: 2454_聯發科_factset_cce77009.md
     Date: 2026/12/01
-    Age: 29 days
-    Quality: 6.7
+    Age: 30 days
+    Quality: 7.1
     Reasons: low_quality
 
 
@@ -48,7 +54,7 @@ Stock: 2891 (中信金)
 
   File: 2891_中信金_factset_df2b28e7.md
     Date: 2026/12/10
-    Age: 20 days
+    Age: 21 days
     Quality: 6.5
     Reasons: low_quality
 
@@ -58,7 +64,7 @@ Stock: 3035 (智原)
 
   File: 3035_智原_factset_d9ad70a6.md
     Date: 2026/11/05
-    Age: 55 days
+    Age: 56 days
     Quality: 6.5
     Reasons: low_quality
 
@@ -68,8 +74,8 @@ Stock: 3443 (創意)
 
   File: 3443_創意_factset_d0260a81.md
     Date: 2026/11/02
-    Age: 58 days
-    Quality: 6.4
+    Age: 59 days
+    Quality: 6.8
     Reasons: low_quality
 
 
@@ -78,14 +84,14 @@ Stock: 3661 (世芯-KY)
 
   File: 3661_世芯-KY_factset_c351e480.md
     Date: 2026/11/14
-    Age: 46 days
-    Quality: 6.9
+    Age: 47 days
+    Quality: 6.8
     Reasons: low_quality
 
   File: 3661_世芯-KY_factset_ee8cbdd0.md
     Date: 2026/11/23
-    Age: 37 days
-    Quality: 6.5
+    Age: 38 days
+    Quality: 6.3
     Reasons: low_quality
 
 
@@ -93,8 +99,7 @@ Stock: 3661 (世芯-KY)
 SUMMARY
 ================================================================================
 Total stocks affected: 7
-Total files to quarantine: 9
-Average age: 70.4 days
-Low quality files: 8
-Inflated quality scores (high score, no data): 1
-Oldest file: 2308_台達電_factset_6f5c4a81.md (242 days)
+Total files to quarantine: 10
+Average age: 90.2 days
+Low quality files: 10
+Oldest file: 2330_台積電_factset_ef1363b5.md (259 days)
