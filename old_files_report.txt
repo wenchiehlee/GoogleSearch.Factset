@@ -1,20 +1,10 @@
 ================================================================================
 QUARANTINE REPORT
-Generated: 2026-12-31 01:01:17
+Generated: 2027-01-01 00:50:30
 Quality threshold: <= 7.4
 ================================================================================
 
-Total old files found: 10
-
-
-Stock: 2308 (台達電)
-  Old files: 1
-
-  File: 2308_台達電_factset_6f5c4a81.md
-    Date: 2026/05/02
-    Age: 243 days
-    Quality: 7.2
-    Reasons: low_quality
+Total old files found: 24
 
 
 Stock: 2330 (台積電)
@@ -22,15 +12,15 @@ Stock: 2330 (台積電)
 
   File: 2330_台積電_factset_ef1363b5.md
     Date: 2026/04/16
-    Age: 259 days
-    Quality: 7.4
-    Reasons: low_quality
+    Age: 260 days
+    Quality: 7.5
+    Reasons: inflated_quality
 
   File: 2330_台積電_factset_9317e36c.md
     Date: 2026/10/15
-    Age: 77 days
-    Quality: 7.4
-    Reasons: low_quality
+    Age: 78 days
+    Quality: 7.5
+    Reasons: inflated_quality
 
 
 Stock: 2454 (聯發科)
@@ -38,14 +28,24 @@ Stock: 2454 (聯發科)
 
   File: 2454_聯發科_factset_ab2d2f65.md
     Date: 2026/10/20
-    Age: 72 days
-    Quality: 7.1
+    Age: 73 days
+    Quality: 6.7
     Reasons: low_quality
 
   File: 2454_聯發科_factset_cce77009.md
     Date: 2026/12/01
-    Age: 30 days
-    Quality: 7.1
+    Age: 31 days
+    Quality: 6.7
+    Reasons: low_quality
+
+
+Stock: 2480 (敦陽科)
+  Old files: 1
+
+  File: 2480_敦陽科_factset_3ad391e9.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
     Reasons: low_quality
 
 
@@ -54,8 +54,28 @@ Stock: 2891 (中信金)
 
   File: 2891_中信金_factset_df2b28e7.md
     Date: 2026/12/10
-    Age: 21 days
+    Age: 22 days
     Quality: 6.5
+    Reasons: low_quality
+
+
+Stock: 3014 (聯陽)
+  Old files: 1
+
+  File: 3014_聯陽_factset_1abcf7e5.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 3022 (威強電)
+  Old files: 1
+
+  File: 3022_威強電_factset_8755322d.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
     Reasons: low_quality
 
 
@@ -64,18 +84,18 @@ Stock: 3035 (智原)
 
   File: 3035_智原_factset_d9ad70a6.md
     Date: 2026/11/05
-    Age: 56 days
+    Age: 57 days
     Quality: 6.5
     Reasons: low_quality
 
 
-Stock: 3443 (創意)
+Stock: 3045 (台灣大)
   Old files: 1
 
-  File: 3443_創意_factset_d0260a81.md
-    Date: 2026/11/02
-    Age: 59 days
-    Quality: 6.8
+  File: 3045_台灣大_factset_67d0a378.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
     Reasons: low_quality
 
 
@@ -84,22 +104,143 @@ Stock: 3661 (世芯-KY)
 
   File: 3661_世芯-KY_factset_c351e480.md
     Date: 2026/11/14
-    Age: 47 days
-    Quality: 6.8
+    Age: 48 days
+    Quality: 6.9
     Reasons: low_quality
 
   File: 3661_世芯-KY_factset_ee8cbdd0.md
     Date: 2026/11/23
-    Age: 38 days
-    Quality: 6.3
+    Age: 39 days
+    Quality: 6.5
+    Reasons: low_quality
+
+
+Stock: 4938 (和碩)
+  Old files: 1
+
+  File: 4938_和碩_factset_68bc873c.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 5269 (祥碩)
+  Old files: 1
+
+  File: 5269_祥碩_factset_5a76800d.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 6166 (凌華)
+  Old files: 1
+
+  File: 6166_凌華_factset_95f05538.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 6285 (啟碁)
+  Old files: 1
+
+  File: 6285_啟碁_factset_fdc3e205.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 6526 (達發)
+  Old files: 1
+
+  File: 6526_達發_factset_47487aaf.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 6690 (安碁資訊)
+  Old files: 1
+
+  File: 6690_安碁資訊_factset_e8f6a7b3.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 6751 (智聯服務)
+  Old files: 1
+
+  File: 6751_智聯服務_factset_9d761992.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 6770 (力積電)
+  Old files: 1
+
+  File: 6770_力積電_factset_630a286e.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 6811 (宏碁資訊)
+  Old files: 1
+
+  File: 6811_宏碁資訊_factset_ae3b3ece.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 7765 (中華資安)
+  Old files: 1
+
+  File: 7765_中華資安_factset_570dcdbd.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 8050 (廣積)
+  Old files: 1
+
+  File: 8050_廣積_factset_439f78e5.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
+    Reasons: low_quality
+
+
+Stock: 8272 (全景軟體)
+  Old files: 1
+
+  File: 8272_全景軟體_factset_d66345bf.md
+    Date: 2027/01/01
+    Age: 0 days
+    Quality: 6.0
     Reasons: low_quality
 
 
 ================================================================================
 SUMMARY
 ================================================================================
-Total stocks affected: 7
-Total files to quarantine: 10
-Average age: 90.2 days
-Low quality files: 10
-Oldest file: 2330_台積電_factset_ef1363b5.md (259 days)
+Total stocks affected: 21
+Total files to quarantine: 24
+Average age: 25.3 days
+Low quality files: 22
+Inflated quality scores (high score, no data): 2
+Oldest file: 2330_台積電_factset_ef1363b5.md (260 days)
