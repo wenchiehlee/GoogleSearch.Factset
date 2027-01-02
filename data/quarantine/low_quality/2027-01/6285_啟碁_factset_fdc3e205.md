@@ -4,13 +4,13 @@ title: 2026-12-30 台股產業新聞整理｜每日新聞 - 族群寶
 quality_score: 6.0
 company: 啟碁
 stock_code: 6285
-md_date: 2027/01/01
-extracted_date: 2026-12-31T23:36:18.369012
-search_query: '"6285" "啟碁" "財測" "中位數"'
+md_date: 2027/01/02
+extracted_date: 2027-01-01T23:39:22.101978
+search_query: '"6285" "啟碁" "分析師" "FactSet"'
 result_index: 2
 content_validation: {'is_valid': True, 'reason': 'Valid content - symbol and name found within 3 characters', 'confidence': 0.997, 'symbol_found': True, 'symbol_in_context': True, 'name_found': True, 'false_positive': False, 'validation_layer': 'proximity_check', 'proximity_distance': 3}
 version: 3.6.2-md-date-migrate
-updated_date: 2026-12-31T23:37:43.958712
+updated_date: 2027-01-01T23:40:32.690375
 ---
 <!doctype html>
 <html lang="zh-Hant" class="no-js">
@@ -68,8 +68,8 @@ updated_date: 2026-12-31T23:37:43.958712
         </span>
       </a>
 
-      <p class="masthead-edition" title="資料日 2027-01-01，每個交易日盤後更新">
-        <time datetime="2027-01-01">01/01</time>
+      <p class="masthead-edition" title="資料日 2027-01-02，每個交易日盤後更新">
+        <time datetime="2027-01-02">01/02</time>
         <span class="edition-label">盤後</span>
       </p>
 
@@ -465,6 +465,8 @@ updated_date: 2026-12-31T23:37:43.958712
     <span class="nv-select-wrap">
       <select class="nv-select" id="date-sel" onchange="window.location.href = this.value + '.html'">
         
+        <option value="2027-01-02" >2027/01/02（週六）</option>
+        
         <option value="2027-01-01" >2027/01/01（週五）</option>
         
         <option value="2026-12-31" >2026/12/31（週四）</option>
@@ -522,8 +524,6 @@ updated_date: 2026-12-31T23:37:43.958712
         <option value="2026-12-05" >2026/12/05（週六）</option>
         
         <option value="2026-12-04" >2026/12/04（週五）</option>
-        
-        <option value="2026-12-03" >2026/12/03（週四）</option>
         
       </select>
     </span>
@@ -9601,7 +9601,7 @@ updated_date: 2026-12-31T23:37:43.958712
       
       <div class="sect">
         <span class="lbl">事件・數字</span>
-        <p>公告載明事實發生日為 115 年 12 月 31 日，法說會時間 14 時 00 分，地點為 Teams 線上直播（https://reurl.cc/QmjEV0）。擇要訊息為「本公司召開線上法人說明會，會中將介紹本公司 115 年第三季之財務及營運現況」。公告並說明提問需求請寄至投資人關係信箱 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="721d1702321f131b1e5c1d17025c111d1f5c0605">[email&#160;protected]</a>，公司將於會後安排專人回覆。發言人為王品傑。</p>
+        <p>公告載明事實發生日為 115 年 12 月 31 日，法說會時間 14 時 00 分，地點為 Teams 線上直播（https://reurl.cc/QmjEV0）。擇要訊息為「本公司召開線上法人說明會，會中將介紹本公司 115 年第三季之財務及營運現況」。公告並說明提問需求請寄至投資人關係信箱 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="59363c29193438303577363c29773a3634772d2e">[email&#160;protected]</a>，公司將於會後安排專人回覆。發言人為王品傑。</p>
       </div>
       
       
@@ -41258,7 +41258,7 @@ updated_date: 2026-12-31T23:37:43.958712
         <span><strong>族群寶</strong><em>台股族群與產業研究</em></span>
       </a>
       <p class="footer-tagline">把台股上市櫃公司整理成看得懂的<span class="nw">族群</span>，每個<span class="nw">交易日</span><span class="nw">盤後</span>更新。</p>
-      <p class="footer-update">最後更新 <time datetime="2027-01-01">2027.01.01</time></p>
+      <p class="footer-update">最後更新 <time datetime="2027-01-02">2027.01.02</time></p>
       <div class="footer-community">
         <p>有問題或想一起討論？歡迎加入 KK 的 LINE 社群，每天盤後一起聊族群與籌碼。</p>
         <a class="footer-line-btn" href="https://line.me/ti/g2/IsiylwWUfrImI4usQ1qG5Z2zqnMfVWAGrHAceA?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default" target="_blank" rel="noopener">
@@ -41547,5 +41547,5 @@ updated_date: 2026-12-31T23:37:43.958712
 })();
 </script>
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a72d1979be9b49f5',t:'MTc5ODc2MDExNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a72d1979be9b49f5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a7355badbde25389',t:'MTc5ODg0NjcxMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7355badbde25389',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
