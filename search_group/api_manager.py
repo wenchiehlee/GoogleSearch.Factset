@@ -680,6 +680,17 @@ class APIManager:
         
         return processed
     
+    @staticmethod
+    def _domain_matches(domain: str, *targets: str) -> bool:
+        """Check whether a domain/URL host equals or is a subdomain of any target."""
+        from urllib.parse import urlparse
+        raw = (domain or '').strip().lower()
+        if not raw:
+            return False
+        parsed = urlparse(raw if '://' in raw else f'https://{raw}')
+        host = (parsed.hostname or '').rstrip('.')
+        return any(host == t or host.endswith(f'.{t}') for t in targets)
+
     def _calculate_relevance_score(self, item: Dict[str, Any]) -> int:
         """Calculate relevance score for search result"""
         score = 0
@@ -689,13 +700,13 @@ class APIManager:
         domain = item.get('displayLink', '').lower()
         
         # Domain scoring (high value for known financial sites)
-        if 'factset.com' in domain:
+        if self._domain_matches(domain, 'factset.com'):
             score += 10
-        elif any(site in domain for site in ['bloomberg.com', 'reuters.com', 'marketwatch.com']):
+        elif self._domain_matches(domain, 'bloomberg.com', 'reuters.com', 'marketwatch.com'):
             score += 8
-        elif any(site in domain for site in ['cnyes.com', 'moneydj.com', 'wealth.com.tw']):
+        elif self._domain_matches(domain, 'cnyes.com', 'moneydj.com', 'wealth.com.tw'):
             score += 6
-        elif any(site in domain for site in ['yahoo.com', 'investing.com']):
+        elif self._domain_matches(domain, 'yahoo.com', 'investing.com'):
             score += 4
         
         # Content scoring (financial terms)
@@ -726,7 +737,7 @@ class APIManager:
         snippet = item.get('snippet', '').lower()
         domain = item.get('displayLink', '').lower()
         
-        return ('factset' in title or 'factset' in snippet or 'factset.com' in domain)
+        return ('factset' in title or 'factset' in snippet or self._domain_matches(domain, 'factset.com'))
     
     def _has_financial_content(self, item: Dict[str, Any]) -> bool:
         """Check if item contains financial content"""

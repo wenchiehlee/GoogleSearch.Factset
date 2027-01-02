@@ -179,16 +179,14 @@ class SearchConfig:
         """Validate configuration with multiple API key support"""
         errors = []
         
-        # Count available API keys
-        api_keys = []
-        primary_key = self.config["api"]["google_api_key"]
-        if primary_key and primary_key.strip():
-            api_keys.append("Primary")
+        # Count available API key slots (slot labels only, never key values)
+        configured_key_slots = []
+        if str(self.config["api"].get("google_api_key") or "").strip():
+            configured_key_slots.append("Primary")
         
         for i in range(1, 15):
-            key = self.config["api"][f"google_api_key{i}"]
-            if key and key.strip():
-                api_keys.append(f"Key{i}")
+            if str(self.config["api"].get(f"google_api_key{i}") or "").strip():
+                configured_key_slots.append(f"Key{i}")
         
         # Count available CSE IDs
         cse_ids = []
@@ -201,13 +199,13 @@ class SearchConfig:
             if cse and cse.strip():
                 cse_ids.append(f"CSE{i}")
         
-        print(f"🔑 API Keys Found: {len(api_keys)} ({', '.join(api_keys) if api_keys else 'None'})")
+        print(f"🔑 API Keys Found: {len(configured_key_slots)} ({', '.join(configured_key_slots) if configured_key_slots else 'None'})")
         print(f"🔍 CSE IDs Found: {len(cse_ids)} ({', '.join(cse_ids) if cse_ids else 'None'})")
         print(f"🛡️  Content Validation: {'✅ Enabled' if self.config['validation']['enabled'] else '❌ Disabled'}")
         print(f"🚀 Comprehensive Search: {'✅ Enabled' if self.config['search']['comprehensive_search'] else '❌ Disabled'}")
-        print(f"🔄 Key Rotation: {'✅ Enabled' if len(api_keys) > 1 else '❌ Single Key Only'}")
+        print(f"🔄 Key Rotation: {'✅ Enabled' if len(configured_key_slots) > 1 else '❌ Single Key Only'}")
         
-        if not api_keys:
+        if not configured_key_slots:
             errors.append("No Google API keys found. At least GOOGLE_SEARCH_API_KEY is required.")
         
         if not cse_ids:

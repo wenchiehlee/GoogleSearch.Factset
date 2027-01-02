@@ -362,7 +362,7 @@ class SearchEngine:
             pass
         
         # Content source bonus
-        if 'cnyes.com' in content:
+        if re.search(r'(?:^|[^a-z0-9.-])cnyes\.com(?=$|[^a-z0-9.-])', content, re.IGNORECASE):
             confidence += 1.5
         elif '鉅亨網' in content:
             confidence += 1.0
